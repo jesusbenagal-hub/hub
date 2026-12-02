@@ -99,7 +99,7 @@ export const baseConfig = defineConfig(
       ],
       "check-file/folder-naming-convention": [
         "error",
-        { "src/**/": "KEBAB_CASE" },
+        { "{src,worker}/**/": "KEBAB_CASE" },
       ],
       "@typescript-eslint/naming-convention": [
         "error",

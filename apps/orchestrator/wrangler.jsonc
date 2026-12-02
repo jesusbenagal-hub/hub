@@ -5,6 +5,9 @@
   // The Workers runtime behaves as it did on this date.
   "compatibility_date": "2026-11-23",
   "main": "./worker/index.ts",
+  "vars": {
+    "API_ROUTES": { "auth": "http://localhost:3000" },
+  },
   "assets": {
     // A path that isn't a file gets index.html: React Router takes it.
     "not_found_handling": "single-page-application",
