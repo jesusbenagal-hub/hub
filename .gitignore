@@ -17,3 +17,6 @@ Thumbs.db
 .turbo
 
 .vitest
+
+# Local state of the Workers runtime (wrangler, @cloudflare/vite-plugin)
+.wrangler/

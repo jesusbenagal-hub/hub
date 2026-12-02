@@ -50,3 +50,14 @@ catalog:
   "@mdx-js/rollup": ^3.1.1
   "@types/mdx": ^2.0.14
   remark-gfm: ^4.0.1
+  "@cloudflare/vite-plugin": ^1.70.2
+  # Exact: the version @cloudflare/vite-plugin depends on, so there is only
+  # one copy of workerd (the local Workers runtime, ~100 MB).
+  wrangler: 4.168.0
+
+# Dependencies allowed to run their install scripts: each downloads or checks
+# its platform binary (wrangler bundles the Worker with esbuild and runs it in
+# workerd).
+allowBuilds:
+  esbuild: true
+  workerd: true

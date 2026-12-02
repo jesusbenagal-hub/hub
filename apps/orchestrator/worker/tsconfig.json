@@ -1,0 +1,10 @@
+{
+  "extends": "@hub/config/tsconfig/base.json",
+  "compilerOptions": {
+    // The Workers runtime, not a browser: no DOM. Its globals (Request,
+    // Response, fetch…) come from the types wrangler generates.
+    "lib": ["es2024"],
+    "types": ["./worker-configuration.d.ts"]
+  },
+  "include": ["."]
+}

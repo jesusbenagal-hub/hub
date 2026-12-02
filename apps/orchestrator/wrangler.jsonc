@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // The first part of its URL: hub.jesusbenagal.workers.dev.
+  "name": "hub",
+  // The Workers runtime behaves as it did on this date.
+  "compatibility_date": "2026-11-23",
+  "main": "./worker/index.ts",
+  "assets": {
+    // A path that isn't a file gets index.html: React Router takes it.
+    "not_found_handling": "single-page-application",
+    // Only /api/* runs the Worker; the rest is served as assets, without it.
+    "run_worker_first": ["/api/*"],
+  },
+}
